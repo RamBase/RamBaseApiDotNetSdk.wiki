@@ -1,0 +1,1 @@
+This flow should be used when the application is acting on behalf of the application itself, and not on a specific user. This flow should not be used if the client_secret cannot be kept 100% secret. Because of that you can never use this from a client-side application.
