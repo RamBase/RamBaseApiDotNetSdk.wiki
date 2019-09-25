@@ -17,7 +17,7 @@ After the user has authorized your application they will be redirected to the ca
 [HttpGet]
 public async Task<IActionResult> ExchangeAuthorizationCode([FromQuery] string code)
 {
-    await _api.LoginWithAuthorizationCodeAsync(code, "http://localhost:44349/oauth2callback");
+    await _api.LoginWithAuthorizationCodeAsync(code, "https://example.com/oauth2callback");
     return Ok("Authorized");
 }
 ```
